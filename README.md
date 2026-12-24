@@ -23,7 +23,7 @@ I build responsive web applications and bring LLM-powered features into real pro
 
 | Project | What it is |
 | --- | --- |
-| [Abroadworks](http://jobs.abroadworks.com/) | AI-powered recruitment platform with job board, candidate portal, admin dashboard and assessment app |
+| [AbroadWorks](https://jobs.olamee.com) | AI-powered recruitment platform with job board, candidate portal, admin dashboard and assessment app |
 | [IPCL Services](http://www.ipclservices.com/) | Corporate website and Android app |
 | [MD Capital](http://www.mdcapital.co.in/) | Wealth management website |
 
